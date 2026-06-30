@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savorium</title>
+    <link
+      rel="icon"
+      href="https://i.pinimg.com/736x/bd/62/a8/bd62a82f5325fa2b1270481c0da6e718.jpg"
+      type="image/x-icon"
+    />
+    <link href="../css/menu.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <!-- logo -->
+      <div class="photo">
+        <img
+          src="https://i.pinimg.com/736x/bd/62/a8/bd62a82f5325fa2b1270481c0da6e718.jpg"
+          alt="logo"
+          class="logo"
+        />
+        <h1>Savorium</h1>
+      </div>
+      <!-- logo  -->
+      <!-- ---------------------------------------------------------------------- -->
+      <!-- list -->
+      <div class="list1">
+        <ul class="list2">
+          <li><a href="/">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="AboutUs.html">About us</a></li>
+          <li><a href="ContactUs.html">Contact us</a></li>
+        </ul>
+      </div>
+      <!-- list -->
+
+      <!-- ---------------------------------------------------------------------- -->
+      <!-- login -->
+      <div class="login">
+        <a href="login.html">
+          <!-- icon (login) -->
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <!-- icon (login) -->
+          <h2>log in</h2>
+        </a>
+      </div>
+      <!-- login -->
+    </header>
+    <!-- Header -->
+    <!-- ---------------------------------------------------------------------- -->
+    <div class="container">
+      <h1>Our Menu</h1>
+      <!-- Tab links -->
+      <div class="tab">
+        <button
+          class="tablinks"
+          onclick="openCity(event, 'Meat')"
+          id="defaultOpen"
+        >
+          Meat
+        </button>
+        <button class="tablinks" onclick="openCity(event, 'Chicken')">
+          Chicken
+        </button>
+        <button class="tablinks" onclick="openCity(event, 'Pizza')">
+          Pizza
+        </button>
+        <button class="tablinks" onclick="openCity(event, 'Dessert')">
+          Dessert
+        </button>
+        <button class="tablinks" onclick="openCity(event, 'Pasta')">
+          Pasta
+        </button>
+         <button class="tablinks" onclick="openCity(event, 'Sandwitch')">
+          Sandwiches
+        </button>
+         <button class="tablinks" onclick="openCity(event, 'Fries')">
+          Fries
+        </button>
+        <input
+          type="text"
+          id="myInput"
+          onkeyup="myFunction()"
+          placeholder="Search for food ...."
+        />
+      </div>
+
+      <!-- Tab content -->
+      <!-- Meat Menu -->
+      <div id="Meat" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/57/1f/ff/571fff618531d22fa694c1e419b309f6.jpg"
+            />
+            <div class="disc">
+              <h4>Hambúrguer</h4>
+              <p>
+                juicy grilled beef patty topped with fresh lettuce, ripe
+                tomatoes, melted cheddar cheese, crispy pickles, and our special
+                signature sauce, all sandwiched between a toasted golden bun. A
+                perfect classic burger experience in every bite!”
+              </p>
+              <div class="price">
+                <p>350 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/80/6c/a3/806ca3ed15a477b86e8f159ff5a281d5.jpg"
+            />
+            <div class="disc">
+              <h4>Garlic Butter Herb Grilled Ribeye Steak</h4>
+              <p>
+                Savor our tender, juicy Ribeye steak, perfectly grilled to your
+                liking and infused with a rich garlic butter and aromatic herbs.
+                Each bite melts in your mouth, delivering an unforgettable blend
+                of flavors that steak lovers will adore.
+              </p>
+              <div class="price">
+                <p>500 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/86/19/6a/86196a719c94e17763f55fe697f7e7dd.jpg"
+            />
+            <div class="disc">
+              <h4>Sausage Sandwich</h4>
+              <p>
+                Enjoy our sizzling sausage sandwich, loaded with flavorful
+                grilled sausages, fresh veggies, and our signature sauce. Get it
+                now at a special discounted price—double the taste, at a
+                fraction of the cost”
+              </p>
+              <div class="price">
+                <p>100 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/e3/e6/3d/e3e63d1a3eee528e587aabb7d8ab1308.jpg"
+            />
+            <div class="disc">
+              <h4>Mixed grill</h4>
+              <p>
+                A hearty mixed grill plate featuring tender steak slices served
+                with fragrant rice, juicy sausage pieces, flavorful kebab cuts,
+                and perfectly wrapped potato rolls. All components are seasoned
+                to perfection and complemented with a rich, savory sauce for a
+                complete and satisfying meal.”
+              </p>
+              <div class="price">
+                <p>350 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/36/2f/b0/362fb0c16b7caf0f1cc6c93848edaf77.jpg"
+            />
+            <div class="disc">
+              <h4>Lamb dish</h4>
+              <p>
+                A tender and flavorful lamb dish featuring slow-cooked meat with
+                a rich aroma and a melt-in-your-mouth texture. The lamb is
+                seasoned perfectly, offering a deep, savory taste that captures
+                the warmth and authenticity of traditional roasted lamb
+              </p>
+              <div class="price">
+                <p>500 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/4b/62/70/4b6270f7cb4305bb9dfda86c1dad80ca.jpg"
+            />
+            <div class="disc">
+              <h4>Meatballs</h4>
+              <p>
+                Juicy, perfectly seasoned meatballs with a tender interior and a
+                slightly crisp exterior. Each bite delivers a rich, savory
+                flavor that’s both comforting and satisfying, making them a
+                delightful addition to any meal
+              </p>
+              <div class="price">
+                <p>100 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/95/da/45/95da450cf42b6595415d906a57c6db2f.jpg"
+            />
+            <div class="disc">
+              <h4>this smoky BBQ meat</h4>
+              <p>
+                Feast your eyes on this smoky BBQ meat platter! Packed with
+                tender grilled ribs, juicy sausages, crispy fries, and a bold
+                dipping sauce, it’s the perfect party centerpiece or weekend
+                indulgence. Serve it with fresh cucumber slices for a refreshing
+                balance—grilled perfection in every bite!
+              </p>
+              <div class="price">
+                <p>500 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ---------------------------------------------- -->
+      <!-- Chicken Menu -->
+      <div id="Chicken" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/0b/53/12/0b5312642a90d9ca3f7ba93d4265544c.jpg"
+            />
+            <div class="disc">
+              <h4>Crispy Chicken Strips Combo Meal</h4>
+              <p>
+                Enjoy a delicious combo featuring crispy golden chicken strips
+                served with a side of perfectly seasoned fries, fresh creamy
+                coleslaw, and a selection of rich dipping sauces including tangy
+                ketchup and zesty garlic mayo. A perfect meal for anyone craving
+                bold flavor and satisfying crunch!”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/92/1e/2b/921e2b3f746b69cfc62d99ca3023e777.jpg"
+            />
+            <div class="disc">
+              <h4>Honey sesame chicken</h4>
+              <p>
+                Honey sesame chicken made with juicy fried chicken breast pieces
+                and tossed in a thick, sweet and savory honey sesame sauce for
+                an easy Chinese takeout recipe at home.
+              </p>
+              <div class="price">
+                <p>500 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/98/ac/a7/98aca7235e2daef565eb3ab1c0b68ef5.jpg"
+            />
+            <div class="disc">
+              <h4>Crispy Baked Chicken</h4>
+              <p>
+                Crispy Baked Chicken Tenders: The Secret to
+                Oven-Fried Perfection
+              </p>
+              <div class="price">
+                <p>100 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/91/d4/a1/91d4a1a649745682b94ea8ddf2b8c7b9.jpg"
+            />
+            <div class="disc">
+              <h4>Fried Chicken</h4>
+              <p>
+                This Spicy Fried Chicken Recipe, infused with a flavorful
+                buttermilk brine, will surely bring the heat to your table.
+                Fried chicken, the quintessential dish in soul food cooking, is
+                given a spicy twist in this recipe, resulting in a perfectly
+                juicy inside and a crispy, mouthwatering exterior. Look no
+                further, this is the peppery kick of heat you've
+                been looking for.
+              </p>
+              <div class="price">
+                <p>350 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/f9/76/7e/f9767e53b25c78131d8ad97768431335.jpg"
+            />
+            <div class="disc">
+              <h4>copycat Chick-fil-A</h4>
+              <p>
+                This incredible copycat Chick-fil-A mac and cheese recipe
+                creates the perfect ultra-creamy, cheesy comfort food that
+                rivals the restaurant version. Made with a three-cheese blend
+                and cooked to perfection in just 45 minutes!
+              </p>
+              <div class="price">
+                <p>500 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/26/ba/c9/26bac96c1b35595137e8d920a69bfa51.jpg"
+            />
+            <div class="disc">
+              <h4>Roasted Duck</h4>
+              <p>
+                Roasted Duck in Wine with Potatoes, Peppers, and Mushrooms!
+                Amazingly Delicious and Beautifully served dish for any
+                special occasion!
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+            src=https://i.pinimg.com/1200x/5a/6c/5d/5a6c5dc3dc0eab7e3ad81b6375eccd8c.jpg
+            " />
+            <div class="disc">
+              <h4>Buffalo chicken</h4>
+              <p>
+                Buffalo chicken tenders are crispy on the outside, juicy on the
+                inside, and coated in a tangy Buffalo sauce that packs just the
+                right amount of heat
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ------------------------------------------------ -->
+      <!-- Pizza -->
+      <div id="Pizza" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/19/aa/9d/19aa9dc1f5f02cf3c233638fe980575e.jpg"
+            />
+            <div class="disc">
+              <h4>Cheesy Pizza</h4>
+              <p>
+                A cheesy delight! This pizza is loaded with gooey, melted cheese
+                that stretches with every bite, offering a rich and creamy
+                flavor. The golden crust perfectly complements the cheesy
+                topping, making it a satisfying treat for cheese lovers
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/d2/c8/d4/d2c8d49ffc78ae72ce4059009464330a.jpg"
+            />
+            <div class="disc">
+              <h4>Seafood Pizza</h4>
+              <p>
+                A seafood lover’s dream! This pizza is topped with succulent
+                shrimp, perfectly cooked to retain their juiciness, layered over
+                a rich tomato sauce and melted cheese. The combination of fresh
+                shrimp, savory sauce, and golden crust creates a flavorful and
+                satisfying experience in every bite
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/50/73/01/50730162dfab945afb918f868724c746.jpg"
+            />
+            <div class="disc">
+              <h4>Chicken Pizza</h4>
+              <p>
+                A delicious chicken pizza topped with tender, seasoned chicken
+                pieces, melted cheese, and a savory tomato sauce. The
+                combination of juicy chicken, rich cheese, and a perfectly baked
+                crust makes every bite flavorful and satisfying
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/73/d5/07/73d50711bc7365373c3f6974be39a383.jpg"
+            />
+            <div class="disc">
+              <h4>Meat Pizza</h4>
+              <p>
+                A hearty meat pizza loaded with seasoned, juicy ground beef,
+                melted cheese, and savory tomato sauce. Each bite delivers a
+                rich, satisfying flavor, combining the perfect balance of tender
+                meat, creamy cheese, and a golden, crispy crust
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/22/95/a3/2295a32bd5b2dbd13372a1014e0044ee.jpg"
+            />
+            <div class="disc">
+              <h4>Veggie Pizza</h4>
+              <p>
+                A fresh and colorful veggie pizza topped with a variety of
+                crisp, vibrant vegetables, melted cheese, and savory tomato
+                sauce. Each bite offers a perfect balance of textures and
+                flavors, making it a healthy and satisfying choice for pizza
+                lovers
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/21/9a/cc/219acc37bef01bebf83eb27612433574.jpg"
+            />
+            <div class="disc">
+              <h4>Chicken Ranch Pizza</h4>
+              <p>
+                A flavorful Chicken Ranch pizza topped with tender, seasoned
+                chicken, creamy ranch sauce, melted cheese, and a golden, crispy
+                crust. Each bite combines savory chicken, rich cheese, and tangy
+                ranch for a deliciously satisfying experience
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/13/50/ce/1350ce1e2de37d0e6168f168af9cf10f.jpg"
+            />
+            <div class="disc">
+              <h4>Pepperoni Pizza</h4>
+              <p>
+                A savory delight loaded with gooey melted cheese, spicy
+                pepperoni slices, and flavorful sausage. The combination of rich
+                cheese, zesty pepperoni, and perfectly seasoned sausage atop a
+                golden, crispy crust makes every bite indulgent and satisfying.
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- -------------------------------------------------------- -->
+      <!-- Dessert -->
+      <div id="Dessert" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img src="https://img.freepik.com/free-photo/delicious-dessert-table_23-2151901938.jpg?t=st=1764280178~exp=1764283778~hmac=5fc17c670b32d37af32d587319999687f90ec7e213b56ea7d25314802e871edb" />
+            <div class="disc">
+              <h4>Molten Chocolate Delight</h4>
+              <p>
+                A luxurious chocolate fondant with a warm, molten chocolate
+                center flowing gently onto the plate, beautifully topped with
+                fresh raspberries and mint leaves. Served alongside a smooth
+                scoop of vanilla ice cream and a drizzle of rich sauce, this
+                dessert perfectly blends warmth, freshness, and indulgent flavor
+                for an unforgettable experience.
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://img.freepik.com/free-photo/eclairs-profiteroles-with-black-chocolate-white-chocolate-with-custard-inside-traditional-french-dessert-top-view_114579-8132.jpg?t=st=1764280343~exp=1764283943~hmac=12686e3a037cc9e26b4b783d82fe385dedcf330242855b176a4fdac9fc04ceb3"
+            />
+            <div class="disc">
+              <h4>Eclairs-profiteroles</h4>
+              <p>
+                eclairs-profiteroles-with-black-chocolate-white-chocolate-with-custard-inside-traditional-french-dessert-top”
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://img.freepik.com/free-photo/creamy-dessert-with-cinnamon-black-tea_140725-6108.jpg?t=st=1764280257~exp=1764283857~hmac=b6075117bc3391324207fa8b2b51d76305cfb699fee2c77c660f2e6460033c09" />
+            <div class="disc">
+              <h4>Creamy-dessert-with-cinnamon</h4>
+              <p>
+                A velvety, cocoa-kissed cream dessert elegantly finished with
+                fresh strawberries and aromatic cinnamon. Paired with vibrant
+                berries and refined garnishes, it offers a sophisticated harmony
+                of flavor and indulgence.
+              </p>
+              <div class="price">
+                <p>200 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/89/51/b4/8951b418baf63cb41cfdc8b0ecbc5811.jpg"
+            />
+            <div class="disc">
+              <h4>Crème Caramel</h4>
+              <p>
+                A classic Crème Caramel dessert featuring a smooth, silky
+                custard topped with a rich, golden caramel sauce. Each spoonful
+                melts in your mouth, offering a perfect balance of sweet and
+                creamy flavors for a delightful finish to any meal.
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/39/02/6c/39026c6a220b20193e51fd4cdea669ca.jpg"
+            />
+            <div class="disc">
+              <h4>Pizza-style crepe</h4>
+              <p>
+                A dessert pizza-style crepe topped with melted chocolate and
+                gooey marshmallows. Crispy at the edges yet soft and tender
+                inside, each slice offers a sweet, indulgent treat perfect for
+                chocolate and marshmallow lovers.
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/b7/fa/b2/b7fab29d06198042bc18a391c8c7508c.jpg"
+            />
+            <div class="disc">
+              <h4>Classic cinnamon</h4>
+              <p>
+                A classic cinnamon roll cake, baked to golden perfection and
+                generously covered with creamy, sweet icing. Soft, fluffy, and
+                fragrant, each piece is packed with warm cinnamon flavor and
+                melts in your mouth — a comforting and indulgent treat.
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/e2/5a/5d/e25a5dbaa6fbf1de0e293457ca3f1955.jpg"
+            />
+            <div class="disc">
+              <h4>Triangular crepe</h4>
+              <p>
+                "Indulge in our delicious triangular crepe, perfectly folded and
+                topped with creamy chocolate ice cream and a generous swirl of
+                fresh cream. A delightful treat that’s as pleasing to the eyes
+                as it is to your taste buds!"
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/74/4e/06/744e06271ec79df166fff93a90884be7.jpg"
+            />
+            <div class="disc">
+              <h4>Crispy waffle</h4>
+              <p>
+                Treat yourself to our golden, crispy waffle drizzled with rich
+                chocolate sauce and sprinkled with delicious Kinder pieces. A
+                perfect blend of crunch, chocolatey goodness, and
+                fun in every bite!"
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/4c/87/1a/4c871a3941ecb4c612dc5a03ecbbda9c.jpg"
+            />
+            <div class="disc">
+              <h4>Creamy hot chocolate</h4>
+              <p>
+                Warm up with our rich and creamy hot chocolate, topped with
+                fluffy marshmallows for the perfect cozy treat."
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/0d/87/b7/0d87b7503518acbce8cc2284f608b2d0.jpg"
+            />
+            <div class="disc">
+              <h4>Toffee Mocha</h4>
+              <p>
+                "Savor our Salted Toffee Mocha, blended with rich hazelnut
+                butter for a perfect balance of sweet, salty, and nutty
+                flavors in every sip."
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/01/f1/c3/01f1c378e6690d51c40cf665b9c54fd2.jpg"
+            />
+            <div class="disc">
+              <h4>Cookie Butter Iced Chai Latte</h4>
+              <p>
+                "Indulge in our Cookie Butter Iced Chai Latte, a creamy blend of
+                spiced chai and smooth cookie butter, served chilled for a
+                refreshing treat."
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/b8/87/13/b88713a2381202519face120ad313b88.jpg"
+            />
+            <div class="disc">
+              <h4>Chocolate coffee mousse</h4>
+              <p>
+                "This chocolate coffee mousse trifles recipe features layers of
+                silky chocolate cream, fluffy coffee mousse, and crunchy cookies
+                — an elegant dessert that’s surprisingly easy to make and
+                perfect for impressing guests or treating yourself.
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/0e/c2/89/0ec289492947872976c5c52215280faa.jpg"
+            />
+            <div class="disc">
+              <h4>Nutella Tiramisu Cups</h4>
+              <p>
+                Nutella Tiramisu Cups: Perfect Mini Treats for Any Occasion
+                These Nutella Tiramisu Cups are the cutest (and tastiest) way to
+                enjoy your favorite dessert! Great for baking recipes, snacks,
+                cookies, and quick lunch recipes when you crave something sweet.
+                Save this tasty treat and make it later
+              </p>
+              <div class="price">
+                <p>150 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- -------------------------------------------------------- -->
+      <!-- Pasta -->
+      <div id="Pasta" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/a4/21/5e/a4215ecd06e228d346c6e69105b79c9a.jpg"
+            />
+            <div class="disc">
+              <h4>Spaghetti</h4>
+              <p>
+                Creamy Mushroom and Beef Bacon Spaghetti—rich, savory, and
+                oh-so-delicious! Perfect for a cozy dinner”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/a6/e1/8f/a6e18f7038d0e901d70e872f53ebf818.jpg"
+            />
+            <div class="disc">
+              <h4>Creamy Shrimp Fettuccine Pasta</h4>
+              <p>
+                Creamy Shrimp Fettuccine Pasta, draped in a homemade Alfredo
+                sauce, offers a luxurious twist on the classic Italian dish.
+                Renowned for its rich texture and decadent flavor profil
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/e1/5c/7a/e15c7a21cdf9e2057b08ab399ffbb968.jpg"
+            />
+            <div class="disc">
+              <h4>meat-filled lasagna</h4>
+              <p>
+                A bubbling tray of rich, cheesy, meat-filled lasagna that brings
+                back Sunday family dinners. This is the ultimate
+                comfort food classic.
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/62/d4/48/62d4487ad9d43e16212489f888ef46c6.jpg"
+            />
+            <div class="disc">
+              <h4>Italian Meatball Lasagna</h4>
+              <p>
+                "Italian Meatball Lasagna Roll-Ups: tender pasta rolled around
+                savory meatballs, smothered in rich tomato sauce and melted
+                cheese—an easy family favorite!"”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/0a/2a/e5/0a2ae5d016b7be5a44fc5630d43fa87f.jpg"
+            />
+            <div class="disc">
+              <h4>Garlic Parmesan Chicken Spaghetti</h4>
+              <p>
+                "Garlic Parmesan Chicken Spaghetti in Spicy Cajun Cream Sauce:
+                tender spaghetti tossed with juicy chicken, garlic, and
+                Parmesan, all coated in a rich and spicy Cajun cream sauce."”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/19/6c/17/196c1791c89372d16c6028cbaa99001d.jpg"
+            />
+            <div class="disc">
+              <h4>Pasta</h4>
+              <p>
+                Delicious pasta topped with tender strips of meat and a rich,
+                flavorful sauce—a comforting dish full of taste in every bite."”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Sandwitches -->
+      <div id="Sandwitch" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/c3/3f/9b/c33f9bfc49c966b9595e448f7920bc78.jpg"
+            />
+            <div class="disc">
+              <h4>Baked Italian Sub Sandwiches</h4>
+              <p>
+                Baked Italian Sub Sandwiches are a scrumptious blend of savory
+                deli meats, gooey provolone cheese, and fresh toppings, all
+                embraced by a perfectly toasted sub roll. This recipe captures
+                the essence of an Italian deli, offering a warm and satisfying
+                meal ideal for family dinners or game day gatherings. Quick to
+                whip up and customizable to suit your taste, these cheesy subs
+                are sure to become a favorite in your home.”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/b1/ab/e5/b1abe512ea19fd47366f5c237135db9a.jpg"
+            />
+            <div class="disc">
+              <h4>Philly Cheesesteak</h4>
+              <p>
+                Craving comfort food? Try these Philly Cheesesteak Sloppy Joes
+                for a delicious twist! Savory beef, melted provolone, and
+                toasted buns—what's not to love? Save this recipe
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/a2/d2/32/a2d23207f00f77c7df33d9a94988007b.jpg"
+            />
+            <div class="disc">
+              <h4>Nacho Cheese Beef Wrap</h4>
+              <p>
+                "Nacho Cheese Beef Wrap: savory beef and melted nacho cheese
+                wrapped in a soft tortilla for a cheesy, satisfying bite.".
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/9f/87/f8/9f87f83fea7e3d21175510d4827eabdd.jpg"
+            />
+            <div class="disc">
+              <h4>This BBQ Chicken Grilled</h4>
+              <p>
+                This BBQ Chicken Grilled Cheese combines the savory flavors of
+                shredded chicken and zesty BBQ sauce with melting cheeses, all
+                nestled between crispy sourdough bread. A true comfort
+                food experience!"”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/00/24/34/002434757aea012127942b396865f1d3.jpg"
+            />
+            <div class="disc">
+              <h4>Chicken Cheesesteak</h4>
+              <p>
+                "Chicken Cheesesteak: tender seasoned chicken, caramelized
+                onions, bell peppers, and creamy provolone piled on a crusty
+                hoagie roll— all the flavor and comfort of a Philly cheesesteak,
+                but lighter and just as delicious!"."”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- fries -->
+      <div id="Fries" class="tabcontent">
+        <div class="cards">
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/00/e9/3c/00e93c53add6a1b7ea9bfafb3e310805.jpg"
+            />
+            <div class="disc">
+              <h4>Golden crispy fries</h4>
+              <p>
+                Golden crispy fries smothered in melted cheese, savory beef, and
+                fresh toppings — these cheesy loaded fries are the ultimate
+                comfort food for any occasion!
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/49/a5/29/49a5293ca1c55f366c51a06fddc7e94d.jpg"
+            />
+            <div class="disc">
+              <h4>Crockpot Kielbasa and Green Beans</h4>
+              <p>
+                "Crockpot Kielbasa and Green Beans: hearty kielbasa, fresh green
+                beans, and tender baby potatoes cooked slowly in the crockpot—a
+                comforting, easy meal perfect for busy evenings."e
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/1200x/a3/a7/5f/a3a75ffbdb517e2966f41d9af8ecb191.jpg"
+            />
+            <div class="disc">
+              <h4>"Cheese Fries</h4>
+              <p>
+                "Cheese Fries: crispy golden fries smothered in melted, gooey
+                cheese for the ultimate indulgent snack."".
+              </p>
+              <div class="price">
+                <p>300 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <img
+              src="https://i.pinimg.com/736x/3b/30/e4/3b30e4ae7fa151cba631a40d84f8a7f3.jpg"
+            />
+            <div class="disc">
+              <h4>Potato cheese sticks</h4>
+              <p>
+                Crispy on the outside, cheesy on the inside — these potato
+                cheese sticks are the perfect snack for any occasion!”
+              </p>
+              <div class="price">
+                <p>250 L.E</p>
+                <button type="button"><i class="fa-solid fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------------------------- -->
+    <!-- ---------------------------------------------------------------------- -->
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <!-- logo -->
+        <div class="photo">
+          <img
+            src="https://i.pinimg.com/736x/bd/62/a8/bd62a82f5325fa2b1270481c0da6e718.jpg"
+            alt="logo"
+            class="logo"
+          />
+          <h1>Savorium</h1>
+        </div>
+        <!-- logo  -->
+        <ul class="socials">
+          <li>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </li>
+        </ul>
+      </div>
+      <p>&copy; 2024 Savorium. All rights reserved.</p>
+    </footer>
+    <!-- Footer -->
+
+    <script src="../javaScript/menu.js">
+    </script>
+    <script
+      src="https://kit.fontawesome.com/687290f122.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

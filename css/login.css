@@ -1,0 +1,235 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  display: flex;
+  background-color: rgb(51, 21, 5);
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  justify-content: space-between;
+}
+/* ---------------------------------------------------------------- */
+/* logo */
+.photo {
+  display: flex;
+}
+.logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 80%;
+  padding-top: 10px;
+}
+.photo h1 {
+  color: rgb(175, 147, 72);
+  margin-left: 5px;
+  font-weight: bold;
+  padding-top: 15px;
+}
+/* logo */
+/* ---------------------------------------------------------------- */
+/* List */
+.list1 {
+  margin-inline: auto;
+}
+.list2 {
+  display: flex;
+  gap: 50px;
+}
+li {
+  padding-left: 10px;
+  list-style: none;
+  margin-top: 12px;
+}
+li a {
+  text-decoration: none;
+  color: rgb(175, 147, 72);
+  font-weight: bold;
+  font-size: 24px;
+}
+li a:hover {
+  color: rgba(241, 5, 5, 0.238);
+}
+/* list */
+/* ---------------------------------------------------------------- */
+/* login */
+.login a {
+  text-decoration: none;
+  display: flex;
+  padding-right: 20px;
+  padding-top: 10px;
+  color: rgb(175, 147, 72);
+}
+
+.fa-solid {
+  padding-top: 26px;
+  padding-right: 20px;
+}
+/* login */
+/* Header */
+/* ------------------------------------------------------------------------------------------------ */
+/* style page login */
+.login-form {
+  background-image: url("https://i.pinimg.com/736x/61/2d/b2/612db2b914c347662eb709f3659a35e3.jpg");
+  max-width: 100%;
+  margin: auto;
+  padding: 10px;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.login-form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.199);
+  z-index: 0;
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+form {
+  border: 3px solid #f1f1f1;
+  max-width: 400px;
+  background-color: rgb(243, 243, 243);
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1;
+}
+form .container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 80%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+.container label {
+  align-self: flex-start;
+  margin-left: 10%;
+  font-weight: bold;
+}
+
+button {
+  background-color: rgb(51, 21, 5);
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 80%;
+  border-radius: 5px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}
+
+img.avatar {
+  width: 40%;
+  border-radius: 50%;
+}
+
+.container {
+  padding: 16px;
+}
+
+span.psw {
+  float: right;
+  padding-top: 16px;
+}
+span.signup {
+  float: left;
+  padding-top: 16px;
+  font-weight: bold;
+}
+span.signup a {
+  text-decoration: none;
+  color: rgb(51, 21, 5);
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+  span.psw {
+    display: block;
+    float: none;
+  }
+  .cancelbtn {
+    width: 100%;
+  }
+}
+/* ------------------------------------------------------------------------------------------------ */
+/* Footer */
+footer {
+  background-color: rgb(51, 21, 5);
+  color: rgb(175, 147, 72);
+  text-align: center;
+  padding-top: 10px;
+  position: static;
+  bottom: 0;
+  width: 100%;
+}
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+}
+.photo .logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 80%;
+  padding-left: 10px;
+}
+.photo h1 {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+footer .socials {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 5px;
+  padding-right: 20px;
+}
+footer .socials li {
+  list-style: none;
+  margin-left: 10px;
+}
+footer .socials li a {
+  font-size: 20px;
+}
+footer .socials li a:hover {
+  color: red;
+}
+footer p {
+  font-size: 14px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+/* footer */
